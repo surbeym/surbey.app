@@ -34,16 +34,16 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Devices', link: '/devices' },
-      { text: 'FAQ', link: '/faq' },
       { text: 'Beta', link: '/beta' },
-      { text: 'Privacy', link: '/privacy' }
+      { text: 'Privacy', link: '/privacy' },
+      { text: 'FAQ', link: '/faq' }
     ],
 
     sidebar: [
       { text: 'Supported Devices', link: '/devices' },
-      { text: 'FAQ', link: '/faq' },
       { text: 'Beta', link: '/beta' },
-      { text: 'Privacy', link: '/privacy' }
+      { text: 'Privacy', link: '/privacy' },
+      { text: 'FAQ', link: '/faq' }
     ],
 
     lastUpdated: {

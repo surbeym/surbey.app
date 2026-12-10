@@ -21,6 +21,9 @@ features:
       <br/>
       Sept 2026
     link: /beta
+  - title: Supported Devices
+    details: Garmin fēnix 7X during the beta, with more watches to follow.
+    link: /devices
   - title: Beta Privacy
     details: Your record locator (PNR) and last name are required to fetch your boarding pass. Read how they're handled.
     link: /privacy

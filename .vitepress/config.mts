@@ -33,11 +33,13 @@ export default defineConfig({
 
     nav: [
       { text: 'Home', link: '/' },
+      { text: 'Devices', link: '/devices' },
       { text: 'Beta', link: '/beta' },
       { text: 'Privacy', link: '/privacy' }
     ],
 
     sidebar: [
+      { text: 'Supported Devices', link: '/devices' },
       { text: 'Beta', link: '/beta' },
       { text: 'Privacy', link: '/privacy' }
     ],

@@ -9,6 +9,21 @@
   --vp-home-hero-name-background: linear-gradient(120deg, #0a7cff 30%, #38bdf8);
 }
 
+/* Markdown sections below the home page features */
+.home-section {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 48px 24px 64px;
+}
+
+@media (min-width: 640px) {
+  .home-section { padding: 48px 48px 64px; }
+}
+
+@media (min-width: 960px) {
+  .home-section { padding: 48px 64px 64px; }
+}
+
 .dark {
   --vp-c-brand-1: #5aa9ff;
   --vp-c-brand-2: #3b95ff;

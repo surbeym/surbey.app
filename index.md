@@ -28,3 +28,13 @@ features:
     details: Your record locator (PNR) and last name are required to fetch your boarding pass. Read how they're handled.
     link: /privacy
 ---
+
+<div class="home-section vp-doc">
+
+## How it works
+
+1. **Enter your booking.** Add your booking reference (PNR) and last name in the Glance Pass phone app.
+2. **Sync to your watch.** Your boarding pass and barcode are fetched and sent to your Garmin watch.
+3. **Glance at the gate.** Raise your wrist and show the barcode to the scanner.
+
+</div>

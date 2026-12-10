@@ -26,4 +26,4 @@ Clear the active flight, or reset app data in the app's settings. That removes t
 
 ## How can I join the beta?
 
-The beta is closed and we aren't taking sign-ups yet. Check the [Beta](/beta) page for news about the public release.
+We're glad you're excited about Glance Pass! The beta is closed, though, and we aren't taking sign-ups yet. Check the [Beta](/beta) page for news about the public release.

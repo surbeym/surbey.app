@@ -8,19 +8,20 @@ hero:
   tagline: Flight details and barcodes, a glance away
   actions:
     - theme: brand
-      text: Screenshots are coming
-#      link: /screens.md
-
+      text: Beta details
+      link: /beta
+    - theme: alt
+      text: Privacy
+      link: /privacy
 
 features:
   - title: Closed Beta In Progress
     details: >
-      Currently validating wrist-based barcode scanning and credential security across supported Garmin wearables. Stay tuned for public release updates! 
+      Currently validating wrist-based barcode scanning and credential security across supported Garmin wearables. Stay tuned for public release updates!
       <br/>
       Sept 2026
-    link: beta.md
+    link: /beta
   - title: Beta Privacy
-    details: Record Locator (PNR) and Lastname are require. Read more
-    link: privacy.md
+    details: Your record locator (PNR) and last name are required to fetch your boarding pass. Read how they're handled.
+    link: /privacy
 ---
-

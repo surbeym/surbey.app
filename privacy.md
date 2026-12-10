@@ -14,7 +14,7 @@ We do not sell, track, or permanently retain your Record Locator, Last Name, or 
 All travel identifiers transferred between your mobile phone, the Garmin wearable device, and airline servers are encrypted in transit using industry-standard Transport Layer Security (TLS/HTTPS).
 
 #### Third-Party Services
-   By using this feature, you acknowledge that your Record Locator and Last Name will be submitted directly or via API to the respective airline or ticketing provider to retrieve your boarding pass details and generating the barcode.
+   By using this feature, you acknowledge that your Record Locator and Last Name will be submitted directly or via API to the respective airline or ticketing provider to retrieve your boarding pass details and generate the barcode.
 
 #### User Control & Deletion
    You can remove your stored booking details at any time by clearing the active flight or resetting application data within the app settings. Once cleared, all local cached identifiers and barcode data are immediately deleted.

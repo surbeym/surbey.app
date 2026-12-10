@@ -1,0 +1,17 @@
+/* Brand colours: sky blue */
+:root {
+  --vp-c-brand-1: #0a6ce0;
+  --vp-c-brand-2: #0a7cff;
+  --vp-c-brand-3: #0a7cff;
+  --vp-c-brand-soft: rgba(10, 124, 255, 0.14);
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #0a7cff 30%, #38bdf8);
+}
+
+.dark {
+  --vp-c-brand-1: #5aa9ff;
+  --vp-c-brand-2: #3b95ff;
+  --vp-c-brand-3: #0a7cff;
+  --vp-c-brand-soft: rgba(90, 169, 255, 0.16);
+}

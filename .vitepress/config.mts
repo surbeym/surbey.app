@@ -46,6 +46,11 @@ export default defineConfig({
       { text: 'Privacy', link: '/privacy' }
     ],
 
+    lastUpdated: {
+      text: 'Last updated',
+      formatOptions: { dateStyle: 'medium' }
+    },
+
     footer: {
       message: 'Glance Pass is an independent app and is not affiliated with or endorsed by Garmin or any airline.',
       copyright: `© ${new Date().getFullYear()} Glance Pass`

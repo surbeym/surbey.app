@@ -1,3 +1,8 @@
+# Privacy Policy
+
+_Last updated: December 10, 2026_
+
+Glance Pass shows your airline boarding pass and barcode on your Garmin watch. This page explains what information the app uses, where it goes, and how to remove it.
 ## Privacy Disclaimer & Data Usage Notice
 1. Data Collection & Purpose
    To retrieve and render your digital boarding pass and barcode on your Garmin device, this application processes your Booking Reference / Record Locator (PNR) and Last Name. This information is used strictly to authenticate with the airline's passenger service system and fetch your active flight itinerary.

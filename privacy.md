@@ -4,28 +4,39 @@ _Last updated: December 10, 2026_
 
 Glance Pass shows your airline boarding pass and barcode on your Garmin watch. This page explains what information the app uses, where it goes, and how to remove it.
 
-## Data collection and purpose
+## What we collect and why
 
-To retrieve and render your digital boarding pass and barcode on your Garmin device, this application processes your Booking Reference / Record Locator (PNR) and Last Name. This information is used strictly to authenticate with the airline's passenger service system and fetch your active flight itinerary.
+To fetch your boarding pass, the app needs your **booking reference** (also called a record locator or PNR) and your **last name**. They are used only to look up your current flight with the airline and to produce your boarding pass barcode.
 
-## Data storage and retention
+## How your data moves
 
-### Local device storage
+1. You enter your booking reference and last name in the Glance Pass phone app.
+2. The phone app sends them to the Glance Pass server.
+3. Our server requests your boarding pass from the airline's systems and sends the result back to your phone.
+4. Your phone syncs the boarding pass to your Garmin watch.
 
-Your Record Locator and Last Name are stored securely on your paired mobile device and synced to your Garmin device solely for the duration of your travel or until you clear your boarding pass.
+Every connection in this chain is encrypted in transit with TLS (HTTPS).
 
-### No permanent server retention
+## Storage and retention
 
-We do not sell, track, or permanently retain your Record Locator, Last Name, or personal travel details on our external servers. Any temporary transmission of your data over server infrastructure occurs solely to fetch boarding details from official airline APIs.
+### On your phone and watch
 
-## Data security
+Your booking reference, last name and boarding pass are kept on your paired phone and Garmin watch only for the duration of your trip, or until you clear the boarding pass.
 
-All travel identifiers transferred between your mobile phone, the Garmin wearable device, and airline servers are encrypted in transit using industry-standard Transport Layer Security (TLS/HTTPS).
+### On our server
 
-## Third-party services
+Our server handles your details only while fetching your boarding pass. We do not permanently keep, sell or track your booking reference, last name or travel details.
 
-By using this feature, you acknowledge that your Record Locator and Last Name will be submitted directly or via API to the respective airline or ticketing provider to retrieve your boarding pass details and generate the barcode.
+## Airlines and other third parties
 
-## User control and deletion
+To fetch your boarding pass, your booking reference and last name are sent to the airline, or its ticketing provider, that issued your booking. That airline's own privacy policy covers how it handles them.
 
-You can remove your stored booking details at any time by clearing the active flight or resetting application data within the app settings. Once cleared, all local cached identifiers and barcode data are immediately deleted.
+Glance Pass is an independent app and is not affiliated with or endorsed by Garmin or any airline.
+
+## Deleting your data
+
+Clear the active flight, or reset app data in the app's settings. This immediately deletes the stored booking details and barcode from your phone and watch.
+
+## Changes to this policy
+
+If the way we handle data changes, we will update this page and the date at the top.

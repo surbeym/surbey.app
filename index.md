@@ -17,7 +17,7 @@ hero:
 features:
   - title: Closed Beta In Progress
     details: >
-      Currently validating wrist-based barcode scanning and credential security on the Garmin fēnix 7X. Not taking sign-ups yet. Stay tuned for public release updates!
+      Currently validating wrist-based barcode scanning and credential security on the Garmin fēnix 7X. Not taking sign-ups yet. Keep your seatbelt fastened for public release updates!
     link: /beta
   - title: Supported Devices
     details: Garmin fēnix 7X during the beta, with more watches to follow.
@@ -34,5 +34,7 @@ features:
 1. **Enter your booking.** Add your booking reference (PNR) and last name in the Glance Pass phone app.
 2. **Sync to your watch.** Your boarding pass and barcode are fetched and sent to your Garmin watch.
 3. **Glance at the gate.** Raise your wrist and show the barcode to the scanner.
+
+No digging through your bag or unlocking your phone at the gate. Your wrist is cleared for boarding.
 
 </div>

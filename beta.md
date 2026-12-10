@@ -14,4 +14,4 @@ Features may change as we polish the final experience.
 
 ## Can I join?
 
-Not yet. The beta is closed and we aren't taking sign-ups. Check back here for news about the public release.
+Not yet. The beta is closed and sign-ups are grounded for now. Check back here for news about the public release.

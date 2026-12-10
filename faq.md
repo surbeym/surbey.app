@@ -10,11 +10,11 @@ During the beta, only the Garmin fēnix 7X. More watches will follow. See [Suppo
 
 ## Which airlines are supported?
 
-The beta supports a single airline. More airlines are planned before and after public release.
+The beta supports a single airline. More airlines are taxiing toward the runway for public release and beyond.
 
 ## Can gate scanners read the barcode?
 
-That is one of the main things the beta is testing. Until public release, keep your airline's app or a paper boarding pass handy as a backup.
+That is one of the main things the beta is testing: we want every scan to be a smooth landing. Until public release, keep your airline's app or a paper boarding pass handy as a backup.
 
 ## Do you store my booking details?
 

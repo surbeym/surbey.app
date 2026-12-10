@@ -17,9 +17,7 @@ hero:
 features:
   - title: Closed Beta In Progress
     details: >
-      Currently validating wrist-based barcode scanning and credential security across supported Garmin wearables. Stay tuned for public release updates!
-      <br/>
-      Sept 2026
+      Currently validating wrist-based barcode scanning and credential security on the Garmin fēnix 7X. Not taking sign-ups yet. Stay tuned for public release updates!
     link: /beta
   - title: Supported Devices
     details: Garmin fēnix 7X during the beta, with more watches to follow.

@@ -18,11 +18,11 @@ That is one of the main things the beta is testing: we want every scan to be a s
 
 ## Do you store my booking details?
 
-Your booking reference and last name are kept on your phone and watch until you clear them. Our server handles them only while fetching your boarding pass and doesn't keep them. See the [Privacy Policy](/privacy) for details.
+Only on your watch. The phone app sends them straight to the airline to fetch your boarding pass and doesn't keep them, and Glance Pass has no server. Your watch deletes the pass and booking details automatically the first time you open the app 24 hours or more after your flight's scheduled departure. See the [Privacy Policy](/privacy) for details.
 
 ## How do I delete my data?
 
-Clear the active flight, or reset app data in the app's settings. That removes the booking details and barcode from your phone and watch straight away.
+Tap **Clear pass** in the watch app. That removes your boarding pass, booking reference and last name from your watch straight away, and resets the app's settings in Garmin Connect to blank.
 
 ## How can I join the beta?
 

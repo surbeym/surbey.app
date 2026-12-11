@@ -6,7 +6,7 @@ const siteUrl = 'https://surbey.app'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
-  title: 'G-Pass', // browser tab title
+  title: siteName, // browser tab title
   description: siteDescription,
   lang: 'en-US',
   cleanUrls: true,

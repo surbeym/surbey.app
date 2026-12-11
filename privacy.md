@@ -40,3 +40,7 @@ Clear the active flight, or reset app data in the app's settings. This immediate
 ## Changes to this policy
 
 If the way we handle data changes, we will update this page and the date at the top.
+
+## Contact
+
+Questions about this policy or your data? Email [developer@surbey.app](mailto:developer@surbey.app).

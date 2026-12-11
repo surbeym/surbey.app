@@ -27,3 +27,7 @@ Clear the active flight, or reset app data in the app's settings. That removes t
 ## How can I join the beta?
 
 We're glad you're excited about Glance Pass! The beta is closed, though, and we aren't taking sign-ups yet. Think of it as a short layover: we'll call your group when boarding opens. Check the [Beta](/beta) page for news about the public release.
+
+## How do I contact you?
+
+Email [developer@surbey.app](mailto:developer@surbey.app).

@@ -30,4 +30,4 @@ We're glad you're excited about Glance Pass! The beta is closed, though, and we 
 
 ## How do I contact you?
 
-Email [developer@surbey.app](mailto:developer@surbey.app).
+Use the contact option on the Glance Pass page in the Garmin Connect IQ Store.

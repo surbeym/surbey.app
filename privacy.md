@@ -55,4 +55,4 @@ If the way we handle data changes, we will update this page and the date at the 
 
 ## Contact
 
-Questions about this policy or your data? Email [developer@surbey.app](mailto:developer@surbey.app).
+Questions about this policy or your data? Contact us through the Glance Pass page in the Garmin Connect IQ Store.

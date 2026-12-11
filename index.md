@@ -4,7 +4,7 @@ layout: home
 
 hero:
   name: "Glance Pass"
-  text: "Garmin Boarding Pass"
+  text: "Boarding passes for Garmin watches"
   tagline: Flight details and barcodes, a glance away
   actions:
     - theme: brand

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-_Last updated: December 10, 2026_
+_Last updated: December 11, 2026_
 
 Glance Pass shows your airline boarding pass and barcode on your Garmin watch. This page explains what information the app uses, where it goes, and how to remove it.
 
@@ -21,7 +21,7 @@ Every connection in this chain is encrypted in transit with TLS (HTTPS).
 
 ### On your phone and watch
 
-Your booking reference, last name and boarding pass are kept on your paired phone and Garmin watch only for the duration of your trip, or until you clear the boarding pass.
+Your booking reference, last name and boarding pass stay on your paired phone and Garmin watch until you clear the active flight or reset app data.
 
 ### On our server
 

@@ -18,7 +18,7 @@ That is one of the main things the beta is testing: we want every scan to be a s
 
 ## Do you store my booking details?
 
-Your booking reference and last name are kept on your phone and watch for your trip. Our server handles them only while fetching your boarding pass and doesn't keep them. See the [Privacy Policy](/privacy) for details.
+Your booking reference and last name are kept on your phone and watch until you clear them. Our server handles them only while fetching your boarding pass and doesn't keep them. See the [Privacy Policy](/privacy) for details.
 
 ## How do I delete my data?
 

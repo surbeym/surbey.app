@@ -1,0 +1,46 @@
+// Dev container for the gpass.surbey.app VitePress site.
+// Self-contained so it works wherever this repo is cloned. Logins are shared with the
+// G-Pass-Stack containers through the same gpass-* volumes.
+{
+  "name": "gpass.surbey.app (VitePress)",
+  // package.json engines: ^20.19.0 || >=22.12.0
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22-bookworm",
+
+  "features": {
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/copilot-cli:1": {},
+    "ghcr.io/anthropics/devcontainer-features/claude-code:1": {}
+  },
+
+  "mounts": [
+    // Linux node_modules kept apart from the Windows one installed on the host
+    "source=gpass-site-node-modules,target=${containerWorkspaceFolder}/node_modules,type=volume",
+    "source=gpass-gh-config,target=/home/node/.config/gh,type=volume",
+    "source=gpass-copilot-config,target=/home/node/.copilot,type=volume",
+    "source=gpass-claude-config,target=/home/node/.claude,type=volume"
+  ],
+
+  "forwardPorts": [5173, 4173],
+  "portsAttributes": {
+    "5173": { "label": "VitePress dev", "onAutoForward": "openBrowser" },
+    "4173": { "label": "VitePress preview", "onAutoForward": "notify" }
+  },
+
+  "remoteUser": "node",
+  "containerEnv": {
+    "CLAUDE_CONFIG_DIR": "/home/node/.claude"
+  },
+
+  "postCreateCommand": "sudo chown -R node:node node_modules /home/node/.config/gh /home/node/.copilot /home/node/.claude && npm ci",
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat",
+        "Vue.volar",
+        "yzhang.markdown-all-in-one"
+      ]
+    }
+  }
+}
